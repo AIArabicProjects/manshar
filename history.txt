@@ -24,3 +24,4 @@ sam-model-version
 agentic-clinical-information-extraction
 gentic-retrieval-augmen-ed-generation-agentic-rag
 deep-dxsearch
+dino-distillation-of-no-labels
